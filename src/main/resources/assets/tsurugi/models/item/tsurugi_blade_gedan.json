@@ -1,0 +1,73 @@
+{
+  "parent": "tsurugi:item/tsurugi_blade_base",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        20,
+        -90,
+        235
+      ],
+      "translation": [
+        23.56,
+        -0.49,
+        1.0
+      ],
+      "scale": [
+        2.4,
+        2.4,
+        1.0
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        20,
+        90,
+        -235
+      ],
+      "translation": [
+        -23.56,
+        -0.49,
+        1.0
+      ],
+      "scale": [
+        2.4,
+        2.4,
+        1.0
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        15,
+        -90,
+        215
+      ],
+      "translation": [
+        11.59,
+        -7.13,
+        1.13
+      ],
+      "scale": [
+        1.6,
+        1.6,
+        0.75
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        15,
+        90,
+        -215
+      ],
+      "translation": [
+        -9.33,
+        -7.13,
+        1.13
+      ],
+      "scale": [
+        1.6,
+        1.6,
+        0.75
+      ]
+    }
+  }
+}

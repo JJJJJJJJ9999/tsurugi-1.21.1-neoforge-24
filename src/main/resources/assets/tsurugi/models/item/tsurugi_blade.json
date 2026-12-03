@@ -1,0 +1,23 @@
+{
+  "parent": "tsurugi:item/tsurugi_blade_base",
+  "overrides": [
+    {
+      "predicate": {
+        "tsurugi:stance": 1.0
+      },
+      "model": "tsurugi:item/tsurugi_blade_jodan"
+    },
+    {
+      "predicate": {
+        "tsurugi:stance": 2.0
+      },
+      "model": "tsurugi:item/tsurugi_blade_chudan"
+    },
+    {
+      "predicate": {
+        "tsurugi:stance": 3.0
+      },
+      "model": "tsurugi:item/tsurugi_blade_gedan"
+    }
+  ]
+}
